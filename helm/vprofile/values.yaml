@@ -38,7 +38,7 @@ secrets:
   rabbitmqPassword: Z3Vlc3Q=
 dockerregistry:
   enabled: false
-  server: https://index.docker.io/v1/
+  server: ""
   username: ""
   password: ""
   email: ""
