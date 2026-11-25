@@ -1,6 +1,6 @@
 app:
-  image: kalister/vprofileapp
-  tag: latest
+  image: 554269191515.dkr.ecr.us-east-1.amazonaws.com/vprofileappimg
+  tag: 06fa1d0
   replicas: 1
   containerPort: 8080
   servicePort: 8080
