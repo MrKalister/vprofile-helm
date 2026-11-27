@@ -22,7 +22,7 @@ spec:
               containerPort: {{ .Values.rabbitmq.containerPort }}
           env:
             - name: RABBITMQ_DEFAULT_USER
-              value: {{ .Values.rabbitmq.defaultUser | quote }}
+              value: "{{ .Values.rabbitmq.defaultUser }}"
             - name: RABBITMQ_DEFAULT_PASS
               valueFrom:
                 secretKeyRef:

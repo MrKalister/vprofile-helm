@@ -34,8 +34,8 @@ ingress:
   servicePort: 8080
   certificateArn: arn:aws:acm:us-east-1:554269191515:certificate/abb03722-5036-43c9-acc0-d91942d0bcde
 secrets:
-  dbPassword: dnByb2RicGFzcw==
-  rabbitmqPassword: Z3Vlc3Q=
+  dbPassword: vprodbpass
+  rmqPassword: guest
 dockerregistry:
   enabled: false
   server: ""

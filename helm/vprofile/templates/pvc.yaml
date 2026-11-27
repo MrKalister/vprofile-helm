@@ -8,4 +8,4 @@ spec:
   resources:
     requests:
       storage: {{ .Values.db.storageSize }}
-  storageClassName: {{ .Values.db.storageClass | quote }}
+  storageClassName: {{ .Values.db.storageClass }}
