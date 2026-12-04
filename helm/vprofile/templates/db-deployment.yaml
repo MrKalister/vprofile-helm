@@ -31,8 +31,8 @@ spec:
             - name: MYSQL_ROOT_PASSWORD
               valueFrom:
                 secretKeyRef:
-                  name: app-secret
-                  key: db-pass
+                  name: {{ .Values.existingSecret | quote }}
+                  key: DB_PASSWORD
       volumes:
         - name: vpro-db-data
           persistentVolumeClaim:

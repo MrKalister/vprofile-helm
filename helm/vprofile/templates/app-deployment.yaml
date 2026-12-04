@@ -24,6 +24,27 @@ spec:
           ports:
             - name: vproapp-port
               containerPort: {{ .Values.app.containerPort }}
+          env:
+            - name: DB_USERNAME
+              valueFrom:
+                secretKeyRef:
+                  name: {{ .Values.existingSecret | quote }}
+                  key: DB_USERNAME
+            - name: DB_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: {{ .Values.existingSecret | quote }}
+                  key: DB_PASSWORD
+            - name: RABBITMQ_USERNAME
+              valueFrom:
+                secretKeyRef:
+                  name: {{ .Values.existingSecret | quote }}
+                  key: RABBITMQ_USERNAME
+            - name: RABBITMQ_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: {{ .Values.existingSecret | quote }}
+                  key: RABBITMQ_PASSWORD
       initContainers:
         - name: init-vprodb
           image: "{{ .Values.initcontainers.image }}:{{ .Values.initcontainers.tag }}"

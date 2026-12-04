@@ -1,3 +1,4 @@
+existingSecret: vprofile-secrets
 app:
   image: 554269191515.dkr.ecr.us-east-1.amazonaws.com/vprofileappimg
   tag: 06fa1d0
@@ -24,7 +25,6 @@ rabbitmq:
   replicas: 1
   containerPort: 5672
   servicePort: 5672
-  defaultUser: guest
 initcontainers:
   image: busybox
   tag: latest
@@ -33,12 +33,5 @@ ingress:
   host: vprofile.kalister.biz
   servicePort: 8080
   certificateArn: arn:aws:acm:us-east-1:554269191515:certificate/abb03722-5036-43c9-acc0-d91942d0bcde
-secrets:
-  dbPassword: vprodbpass
-  rmqPassword: guest
 dockerregistry:
   enabled: false
-  server: ""
-  username: ""
-  password: ""
-  email: ""
