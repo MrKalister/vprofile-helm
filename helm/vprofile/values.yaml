@@ -7,7 +7,7 @@ app:
   servicePort: 8080
 db:
   image: kalister/vprofiledb
-  tag: latest
+  tag: "1.0.1"
   replicas: 1
   containerPort: 3306
   servicePort: 3306
@@ -15,19 +15,19 @@ db:
   storageSize: 3Gi
 memcached:
   image: memcached
-  tag: latest
+  tag: "1.6.45"
   replicas: 1
   containerPort: 11211
   servicePort: 11211
 rabbitmq:
   image: rabbitmq
-  tag: latest
+  tag: "4.3.8"
   replicas: 1
   containerPort: 5672
   servicePort: 5672
 initcontainers:
   image: busybox
-  tag: latest
+  tag: "1.37.0-glibc"
 ingress:
   enabled: true
   host: vprofile.kalister.biz
